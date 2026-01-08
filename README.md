@@ -1,5 +1,4 @@
-Email Spam Classifier 📨
-Project Overview
+# Email Spam Classifier 
 
 This project demonstrates a complete Machine Learning workflow for classifying emails as spam or ham (not spam) using Natural Language Processing (NLP) techniques.
 
